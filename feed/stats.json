@@ -1,28 +1,28 @@
 {
-  "last_run": "2026-12-17T14:48:58.269786Z",
+  "last_run": "2026-12-17T19:31:20.516853Z",
   "last_run_stats": {
-    "domains_processed": 1616,
-    "phishing_detected": 147,
-    "new_unique_phishing": 0,
-    "elapsed_time": 347.14,
+    "domains_processed": 1614,
+    "phishing_detected": 148,
+    "new_unique_phishing": 1,
+    "elapsed_time": 267.93,
     "excluded_by_reason": {
-      "gibberish-chain": 199,
-      "no-brand": 535,
-      "not-suspicious-platform": 516,
-      "foreign-market:gambling": 1,
+      "no-brand": 533,
+      "gibberish-chain": 202,
+      "not-suspicious-platform": 510,
+      "foreign-market:gambling": 2,
       "whitelisted": 90,
       "foreign-market:ua": 1,
-      "foreign-market:id": 2,
       "infrastructure": 7,
       "no-bg-context": 78,
       "foreign-market:de": 14,
-      "foreign-market:ru": 6
+      "foreign-market:ru": 6,
+      "foreign-market:id": 3
     }
   },
   "cumulative_stats": {
-    "total_domains_scanned": 5959507,
-    "total_unique_phishing_found": 397,
-    "total_runs": 3596,
+    "total_domains_scanned": 5961121,
+    "total_unique_phishing_found": 398,
+    "total_runs": 3597,
     "phishing_detection_rate": 0.01
   },
   "all_phishing_domains": [
@@ -343,6 +343,7 @@
     "revolut.dostavka-olx-bg-parite.online",
     "saugat-egov-tools.pages.dev",
     "ship24-speedy.cfd",
+    "speedy-8pp.pages.dev",
     "speedy-bg-public.cfd",
     "speedy-bg.id2954728.shop",
     "speedy-bg.inkl63179.life",
