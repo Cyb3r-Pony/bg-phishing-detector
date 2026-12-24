@@ -1,29 +1,29 @@
 {
-  "last_run": "2026-12-24T07:10:04.351774Z",
+  "last_run": "2026-12-24T15:16:36.238393Z",
   "last_run_stats": {
-    "domains_processed": 1573,
+    "domains_processed": 1545,
     "phishing_detected": 149,
-    "new_unique_phishing": 1,
-    "elapsed_time": 528.35,
+    "new_unique_phishing": 0,
+    "elapsed_time": 292.84,
     "excluded_by_reason": {
-      "gibberish-chain": 127,
-      "no-brand": 526,
-      "not-suspicious-platform": 537,
-      "foreign-market:gambling": 3,
+      "gibberish-chain": 114,
+      "no-brand": 529,
+      "not-suspicious-platform": 528,
+      "foreign-market:gambling": 1,
       "whitelisted": 89,
       "foreign-market:ua": 1,
-      "no-bg-context": 87,
       "infrastructure": 7,
-      "foreign-market:de": 16,
-      "foreign-market:ru": 7,
-      "foreign-market:id": 3,
-      "foreign-market:gr": 1
+      "no-bg-context": 85,
+      "foreign-market:de": 14,
+      "foreign-market:ru": 6,
+      "foreign-market:gr": 1,
+      "foreign-market:id": 1
     }
   },
   "cumulative_stats": {
-    "total_domains_scanned": 6006917,
+    "total_domains_scanned": 6008462,
     "total_unique_phishing_found": 401,
-    "total_runs": 3626,
+    "total_runs": 3627,
     "phishing_detection_rate": 0.01
   },
   "all_phishing_domains": [
